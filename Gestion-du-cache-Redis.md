@@ -2,4 +2,7 @@
 
 Se connecter en bash sur le container redis, puis exécuter :
 
-`redis-cli --scan --pattern '*preprod*' | xargs redis-cli unlink`
+```
+redis-cli --scan --pattern '*preprod*' > ~/keys.txt
+cat ~/keys.txt | while read rediskey; do echo "Deleting $rediskey" && redis-cli unlink $rediskey; done
+```
