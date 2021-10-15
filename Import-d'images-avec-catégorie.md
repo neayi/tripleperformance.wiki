@@ -1,0 +1,1 @@
+`php wiki.php importImages.php --comment=\\\"Image pour les portails [[Category:Images pour les portails]]\\\" "~/design_work/Icons\ and\ artwork/portails/"`
