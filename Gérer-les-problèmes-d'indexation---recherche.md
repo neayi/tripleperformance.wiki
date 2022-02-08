@@ -1,10 +1,12 @@
 Pour les problèmes de type : `FORBIDDEN index read-only / allow delete (api)`
 
-* Relancer `html/maintenance/setupElasticSearch.sh`
-* Si erreur, vérifier l'espace disque disponible.
+* Relancer `php wiki.php --prod setupElasticSearch.sh`
+* Puis `php wiki.php --prod runJobs.php`
+
+Si erreur, vérifier l'espace disque disponible. Il faudra peut-être supprimer ou reconstruire les index :
 
 ## Accéder à elasticVue
 * Prod : https://elasticvue.tripleperformance.fr/
-* Utiliser comme url de connexion : https://elastic:xxxxxxxx@elasticsearch.tripleperformance.fr (mot de passe dans le fichier `.env` --> `ELASTICSEARCH_SERVER`)
+* Utiliser comme url de connexion : https://elasticsearch.tripleperformance.fr (identifiant et mot de passe dans le fichier `.env` --> `ELASTICSEARCH_SERVER`)
 * Une fois dans ElasticVue, aller dans Utilities --> Set all indices to writable
 
