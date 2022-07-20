@@ -13,3 +13,15 @@
 * Faire un reset du mot de passe admin si nécessaire avec `rake admin:create`
 * Mettre à jour les préférences (Discourse Connect)
 * Vérifier les clés API
+
+## Pour restorer une base de prod en dev : 
+Prendre le secret dans le .env dans insights, puis :
+```
+~/discourse$ ./launcher enter app
+/var/www/discourse# rails c
+SiteSetting.discourse_connect_url="https://insights.dev.tripleperformance.fr/discourse/sso"
+SiteSetting.discourse_connect_secret ="xxxxxxxxxxx"
+SiteSetting.enable_discourse_connect = true
+SiteSetting.enable_local_logins = false
+exit
+```
