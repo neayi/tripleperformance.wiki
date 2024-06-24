@@ -25,3 +25,8 @@ SiteSetting.enable_discourse_connect = true
 SiteSetting.enable_local_logins = false
 exit
 ```
+
+Pour utiliser un forum dans une autre langue que le français, préciser le nom du forum : 
+```
+RAILS_DB=forum_en rake db:migrate
+```
