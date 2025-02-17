@@ -19,7 +19,7 @@ Prendre le secret dans le .env dans insights, puis :
 ```
 ~/discourse$ ./launcher enter app
 /var/www/discourse# rails c
-SiteSetting.discourse_connect_url="https://insights.dev.tripleperformance.fr/discourse/sso"
+SiteSetting.discourse_connect_url="https://insights.dev.tripleperformance.fr/fr/neayi/discourse/sso"
 SiteSetting.discourse_connect_secret ="xxxxxxxxxxx"
 SiteSetting.enable_discourse_connect = true
 SiteSetting.enable_local_logins = false
