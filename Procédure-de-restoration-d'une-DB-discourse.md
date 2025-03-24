@@ -3,7 +3,7 @@
 * Désactiver la connexion DiscourseConnect à partir de la ligne de commande : 
 
 ```
-~/discourse$ ./launcher enter app
+~/discourse$ ./launcher enter forum
 /var/www/discourse# rails c
 [1] pry(main)> SiteSetting.enable_discourse_connect = false
 [2] pry(main)> SiteSetting.enable_local_logins = true
@@ -17,7 +17,7 @@
 ## Pour restorer une base de prod en dev : 
 Prendre le secret dans le .env dans insights, puis :
 ```
-~/discourse$ ./launcher enter app
+~/discourse$ ./launcher enter forum
 /var/www/discourse# rails c
 SiteSetting.discourse_connect_url="https://insights.dev.tripleperformance.fr/fr/neayi/discourse/sso"
 SiteSetting.discourse_connect_secret ="xxxxxxxxxxx"
