@@ -5,9 +5,9 @@
 ```
 ~/discourse$ ./launcher enter forum
 /var/www/discourse# rails c
-[1] pry(main)> SiteSetting.enable_discourse_connect = false
-[2] pry(main)> SiteSetting.enable_local_logins = true
-[3] pry(main)> exit
+SiteSetting.enable_discourse_connect = false
+SiteSetting.enable_local_logins = true
+exit
 ```
 
 * Faire un reset du mot de passe admin si nécessaire avec `rake admin:create`
